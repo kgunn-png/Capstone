@@ -1,0 +1,25 @@
+
+import tkinter as tk
+root = tk.Tk(screenName='GroceryList')
+label = tk.Label(root, text='Grocery List')
+label.place(x=200, y=40)
+
+button = tk.Button(root, text="Stop", width=25, command=root.destroy)
+button.place(x=200, y=160)
+
+window = tk.Tk()
+window.title("To-Do List")
+window.geometry("400x250")
+
+class GroceryList:
+    ingredientCount = 0
+
+def __init__(self):
+        self.food = input('Ingredients: ')
+        self.bbd = input('Best by Date: ')
+        GroceryList.ingredientCount +=1
+
+def __init__(self):
+        print('Ingredient: ', self.food, "Best by Date: ", self.bbd)    
+
+root.mainloop()
